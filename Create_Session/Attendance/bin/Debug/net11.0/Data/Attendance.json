@@ -1,0 +1,11 @@
+[
+  {
+    "Id": 1,
+    "BatchId": 1,
+    "SessionName": "Communication Skills",
+    "SessionDate": "2026-12-18T00:00:00",
+    "StartTime": "09:00:00",
+    "EndTime": "10:00:00",
+    "Status": "Scheduled"
+  }
+]

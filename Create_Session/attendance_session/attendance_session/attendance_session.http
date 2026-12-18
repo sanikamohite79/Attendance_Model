@@ -1,0 +1,11 @@
+@attendance_session_HostAddress = http://localhost:5018
+
+GET {{attendance_session_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{attendance_session_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
