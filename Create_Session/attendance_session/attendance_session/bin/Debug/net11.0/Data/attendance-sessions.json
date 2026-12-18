@@ -1,0 +1,24 @@
+[
+  {
+    "Id": 1,
+    "BatchId": 2,
+    "PolicyId": 1,
+    "SessionDate": "2026-12-17T00:00:00",
+    "SessionName": "AI",
+    "StartTime": "2026-12-17T11:00:00",
+    "EndTime": "2026-12-17T13:00:00",
+    "GracePeriodMinutes": 10,
+    "Message": "Attendance session created successfully."
+  },
+  {
+    "Id": 4,
+    "BatchId": 1,
+    "PolicyId": 1,
+    "SessionDate": "2026-12-17T00:00:00",
+    "SessionName": "AI",
+    "StartTime": "2026-12-17T11:00:00",
+    "EndTime": "2026-12-17T13:00:00",
+    "GracePeriodMinutes": 10,
+    "Message": "Attendance session created successfully."
+  }
+]

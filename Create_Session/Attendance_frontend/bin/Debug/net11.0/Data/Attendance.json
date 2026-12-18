@@ -1,0 +1,47 @@
+[
+  {
+    "Id": 1,
+    "BatchId": 1,
+    "SessionName": "Communication Skills",
+    "SessionDate": "2026-12-18T00:00:00",
+    "StartTime": "09:00:00",
+    "EndTime": "10:00:00",
+    "Status": "Scheduled"
+  },
+  {
+    "Id": 2,
+    "BatchId": 1,
+    "SessionName": "C#",
+    "SessionDate": "2026-12-19T00:00:00",
+    "StartTime": "17:33:00",
+    "EndTime": "11:34:00",
+    "Status": "Scheduled"
+  },
+  {
+    "Id": 3,
+    "BatchId": 3,
+    "SessionName": ".NET",
+    "SessionDate": "2026-12-18T00:00:00",
+    "StartTime": "14:29:00",
+    "EndTime": "15:29:00",
+    "Status": "Scheduled"
+  },
+  {
+    "Id": 4,
+    "BatchId": 4,
+    "SessionName": "Python",
+    "SessionDate": "2026-12-19T00:00:00",
+    "StartTime": "11:06:00",
+    "EndTime": "00:06:00",
+    "Status": "Scheduled"
+  },
+  {
+    "Id": 5,
+    "BatchId": 4,
+    "SessionName": "Python",
+    "SessionDate": "2026-12-19T00:00:00",
+    "StartTime": "01:00:00",
+    "EndTime": "02:00:00",
+    "Status": "Completed"
+  }
+]
