@@ -19,5 +19,12 @@
     "AttendanceDate": "2026-12-18T00:00:00",
     "Status": "Absent",
     "MarkedAt": "2026-12-18T15:30:04.8360815+05:30"
+  },
+  {
+    "Id": 4,
+    "StudentId": 102,
+    "AttendanceDate": "2026-12-22T00:00:00",
+    "Status": "Present",
+    "MarkedAt": "2026-12-22T17:38:10.9252516+05:30"
   }
 ]

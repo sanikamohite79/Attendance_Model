@@ -2,7 +2,7 @@ import AttendanceDashboard from './components/AttendanceDashboard'
 import './App.css'
 
 function App() {
-  return <AttendanceDashboard />
+  return <AttendanceDashboard  />
 }
 
 export default App

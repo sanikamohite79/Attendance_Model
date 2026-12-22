@@ -89,11 +89,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\TAP\\Tfl_Attendance\\Create_Session\\Attendance_frontend\\Attendance.csproj",
+      "projectUniqueName": "D:\\TAP\\Attendance_Model\\Create_Session\\Attendance_frontend\\Attendance.csproj",
       "projectName": "Attendance",
-      "projectPath": "D:\\TAP\\Tfl_Attendance\\Create_Session\\Attendance_frontend\\Attendance.csproj",
+      "projectPath": "D:\\TAP\\Attendance_Model\\Create_Session\\Attendance_frontend\\Attendance.csproj",
       "packagesPath": "C:\\Users\\sanik\\.nuget\\packages\\",
-      "outputPath": "D:\\TAP\\Tfl_Attendance\\Create_Session\\Attendance_frontend\\obj\\",
+      "outputPath": "D:\\TAP\\Attendance_Model\\Create_Session\\Attendance_frontend\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

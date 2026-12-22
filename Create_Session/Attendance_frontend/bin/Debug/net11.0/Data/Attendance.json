@@ -43,5 +43,14 @@
     "StartTime": "01:00:00",
     "EndTime": "02:00:00",
     "Status": "Completed"
+  },
+  {
+    "Id": 6,
+    "BatchId": 1,
+    "SessionName": "C#",
+    "SessionDate": "2026-12-18T00:00:00",
+    "StartTime": "00:00:00",
+    "EndTime": "01:00:00",
+    "Status": "Scheduled"
   }
 ]

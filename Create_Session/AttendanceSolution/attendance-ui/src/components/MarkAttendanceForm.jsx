@@ -3,7 +3,7 @@ import { useState } from 'react'
 const statuses = ['Present', 'Absent', 'Late', 'Excused']
 
 function MarkAttendanceForm({ onSubmit, loading }) {
-  const [form, setForm] = useState({studentId: '',attendanceDate: new Date().toISOString().slice(0, 10),status: 'Present',})
+  const [form, setForm] = useState({studentId: '',attendanceDate: '',status: 'Present',})
 
   function handleSubmit(event) {event.preventDefault()
      onSubmit(form) 
